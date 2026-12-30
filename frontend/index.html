@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopSmart AI - intelligent shopping with catalogue-based recommendations">
+  <title>ShopSmart AI</title>
+  <link rel="icon" href="http://127.0.0.1:8003/favicon.ico" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#">ShopSmart <span>AI</span></a>
+      <div class="nav-actions">
+        <button id="cart-toggle" class="icon-button" aria-label="Open shopping cart">
+          <span aria-hidden="true">🛒</span>
+          <span id="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Smarter shopping starts here</p>
+        <h1>Find what you love, <span>faster.</span></h1>
+        <p>Explore curated products or ask our AI shopping assistant for a personalised recommendation.</p>
+      </div>
+    </section>
+
+    <section class="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Our catalogue</p>
+          <h2 id="catalogue-title">Explore products</h2>
+        </div>
+        <div class="filters">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="Search products..." aria-label="Search products">
+          </label>
+          <select id="category-filter" aria-label="Filter products by category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+      </div>
+      <p id="product-status" role="status">Loading products...</p>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <aside id="cart-panel" class="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your cart</h2>
+      <button id="cart-close" class="close-button" aria-label="Close cart">×</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+      <button id="checkout-button" class="primary-button" type="button">Continue shopping</button>
+    </div>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+
+  <button id="chat-toggle" class="chat-toggle" aria-label="Open AI shopping assistant">
+    <span aria-hidden="true">✦</span>
+  </button>
+  <section id="chat-panel" class="chat-panel" aria-label="AI shopping assistant" aria-hidden="true">
+    <div class="chat-header">
+      <div>
+        <strong>ShopSmart AI</strong>
+        <span>Catalogue-powered assistant</span>
+      </div>
+      <div class="chat-actions">
+        <button id="chat-clear" aria-label="Clear chat">Clear</button>
+        <button id="chat-close" aria-label="Close chat">×</button>
+      </div>
+    </div>
+    <div id="chat-messages" class="chat-messages" aria-live="polite">
+      <div class="message assistant">Hi! Tell me what you're looking for, or ask about a product, budget, or category.</div>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" maxlength="500" autocomplete="off" placeholder="Ask about products..." aria-label="Chat message">
+      <button id="chat-send" type="submit" aria-label="Send message">➤</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

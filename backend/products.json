@@ -1,0 +1,162 @@
+[
+  {
+    "id": "elec-001",
+    "name": "NovaBook 14 Laptop",
+    "description": "A lightweight 14-inch laptop with 8GB RAM and 512GB SSD for everyday work.",
+    "price": 44999,
+    "category": "Electronics",
+    "rating": 4.6,
+    "stock": 12,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "elec-002",
+    "name": "NovaPhone X",
+    "description": "A 6.5-inch smartphone with a 50MP camera and all-day battery life.",
+    "price": 18999,
+    "category": "Electronics",
+    "rating": 4.5,
+    "stock": 18,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "elec-003",
+    "name": "Pulse Wireless Headphones",
+    "description": "Over-ear wireless headphones with active noise cancellation.",
+    "price": 3499,
+    "category": "Electronics",
+    "rating": 4.4,
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "elec-004",
+    "name": "Pulse Mini Speaker",
+    "description": "A portable Bluetooth speaker with rich sound and splash resistance.",
+    "price": 2499,
+    "category": "Electronics",
+    "rating": 4.3,
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "elec-005",
+    "name": "SmartFit Watch",
+    "description": "Fitness smartwatch with step tracking, heart-rate monitoring, and sleep insights.",
+    "price": 5999,
+    "category": "Electronics",
+    "rating": 4.2,
+    "stock": 16,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "fashion-001",
+    "name": "Urban Runner Sneakers",
+    "description": "Lightweight everyday sneakers with a breathable mesh upper.",
+    "price": 2799,
+    "category": "Fashion",
+    "rating": 4.5,
+    "stock": 22,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "fashion-002",
+    "name": "Classic Cotton Jacket",
+    "description": "A versatile cotton-blend jacket for casual layering.",
+    "price": 3299,
+    "category": "Fashion",
+    "rating": 4.1,
+    "stock": 14,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "fashion-003",
+    "name": "Everyday Canvas Tote",
+    "description": "A sturdy canvas tote with a spacious inner compartment.",
+    "price": 899,
+    "category": "Fashion",
+    "rating": 4.0,
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "home-001",
+    "name": "Breeze Desk Lamp",
+    "description": "Minimal adjustable desk lamp with a warm LED light.",
+    "price": 1499,
+    "category": "Home",
+    "rating": 4.4,
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "home-002",
+    "name": "Ceramic Coffee Mug Set",
+    "description": "Set of two handmade-style ceramic mugs in neutral colours.",
+    "price": 799,
+    "category": "Home",
+    "rating": 4.3,
+    "stock": 35,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "home-003",
+    "name": "Comfort Memory Cushion",
+    "description": "Soft memory foam cushion with a removable washable cover.",
+    "price": 1199,
+    "category": "Home",
+    "rating": 4.2,
+    "stock": 28,
+    "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "beauty-001",
+    "name": "Glow Daily Moisturizer",
+    "description": "Lightweight daily face moisturizer for normal and combination skin.",
+    "price": 1299,
+    "category": "Beauty",
+    "rating": 4.6,
+    "stock": 24,
+    "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "beauty-002",
+    "name": "Calm Lavender Diffuser",
+    "description": "Compact fragrance diffuser with a calming lavender scent.",
+    "price": 1799,
+    "category": "Beauty",
+    "rating": 4.1,
+    "stock": 19,
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "sports-001",
+    "name": "Flex Yoga Mat",
+    "description": "Non-slip exercise mat with cushioning for yoga and floor workouts.",
+    "price": 1599,
+    "category": "Sports",
+    "rating": 4.7,
+    "stock": 26,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "sports-002",
+    "name": "TrailSteel Water Bottle",
+    "description": "Insulated stainless-steel water bottle that keeps drinks cool.",
+    "price": 699,
+    "category": "Sports",
+    "rating": 4.5,
+    "stock": 50,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "books-001",
+    "name": "The Mindful Morning",
+    "description": "A practical paperback guide to building calm daily routines.",
+    "price": 499,
+    "category": "Books",
+    "rating": 4.4,
+    "stock": 32,
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80"
+  }
+]
